@@ -1,0 +1,14 @@
+class Solution:
+    def longestConsecutive(self, nums: list[int]) -> int:
+        s = set(nums)
+        length = 0 
+        longest = 0
+        for n in s :
+            if (n - 1) not in s :
+                length = 0
+
+                while (n + length) in s :
+                    length += 1
+                longest = max(longest , length)
+        
+        return longest
