@@ -1,3 +1,6 @@
+import java.util.Map;
+import java.util.HashMap;
+
 class Solution {
     public int subarraySum(int[] arr, int k) {
         int[] prefix = new int[arr.length];
