@@ -12,7 +12,6 @@ class Solution {
         }
 
         Map<Integer , Integer> mp = new HashMap<>();
-
         mp.put(0 , 1);
         int res = 0;
         for ( int i = 0 ; i < prefix.length ; i++) {
